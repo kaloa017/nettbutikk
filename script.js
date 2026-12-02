@@ -141,4 +141,10 @@ if (sokefelt) {
     });
 }
 
+document.querySelectorAll(".kjopKnapp").forEach(knapp => {
+    knapp.addEventListener("click", () => {
+        endreAntall(Number(knapp.dataset.id), 1);
+    });
+});
+
 oppdaterAlt();
